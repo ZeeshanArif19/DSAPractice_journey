@@ -203,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0046-permutations) |
+| [0049-group-anagrams](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0055-jump-game) |
 | [0057-insert-interval](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0057-insert-interval) |
@@ -485,6 +486,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0041-first-missing-positive](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0041-first-missing-positive) |
+| [0049-group-anagrams](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -540,6 +542,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0006-zigzag-conversion](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0006-zigzag-conversion) |
 | [0032-longest-valid-parentheses](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0032-longest-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0091-decode-ways) |
@@ -1033,6 +1036,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0148-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0215-kth-largest-element-in-an-array) |
