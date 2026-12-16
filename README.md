@@ -266,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0518-coin-change-ii](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0542-01-matrix) |
 | [0554-brick-wall](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0554-brick-wall) |
+| [0560-subarray-sum-equals-k](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0560-subarray-sum-equals-k) |
 | [0611-valid-triangle-number](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0611-valid-triangle-number) |
 | [0621-task-scheduler](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0621-task-scheduler) |
 | [0630-course-schedule-iii](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0630-course-schedule-iii) |
@@ -517,6 +518,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0554-brick-wall](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0554-brick-wall) |
+| [0560-subarray-sum-equals-k](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0621-task-scheduler) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0692-top-k-frequent-words](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0692-top-k-frequent-words) |
@@ -669,6 +671,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0209-minimum-size-subarray-sum) |
 | [0410-split-array-largest-sum](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0410-split-array-largest-sum) |
+| [0560-subarray-sum-equals-k](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/0713-subarray-product-less-than-k) |
 | [1094-car-pooling](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/ZeeshanArif19/DSAPractice_journey/tree/master/1109-corporate-flight-bookings) |
